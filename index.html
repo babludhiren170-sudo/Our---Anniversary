@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Anniversary ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HOME SCREEN -->
+
+    <section id="home-screen" class="screen home-screen">
+
+        <div class="heart">❤️</div>
+
+        <h1>Happy Anniversary,<br>My Love ❤️</h1>
+
+        <p>A little surprise made just for you...</p>
+
+        <button class="surprise-btn" onclick="openSurprise()">
+            Open Your Surprise 💌
+        </button>
+
+    </section>
+
+
+    <!-- SECOND SCREEN -->
+
+    <section id="letter-screen" class="screen letter-screen hidden">
+
+        <div class="floating-hearts" id="floating-hearts"></div>
+
+        <div class="letter-card">
+
+            <div class="letter-heart">💗</div>
+
+            <h1>Heyyy Kuchipuchiiiiiii 🥹</h1>
+
+            <h2>Happiest Anniversary Merii Jaaann!!!!!!!!!! ❤️</h2>
+
+            <div class="love-letter">
+
+                <p>
+                    I wish I could be with you on this special day,
+                    hold your hands, hug you, and celebrate our anniversary together. 🥺❤️
+                    Chahe hum dono kitni baar bhi lade,
+                    I love you sooo soo soo much, my loveee! 💗
+                </p>
+
+                <p>
+                    Even though I don't like long-distance relationships,
+                    with you by my side, I never thought this wouldn't work.
+                    Hum dono kitne bhi door rahein, we love each other sooo much,
+                    and I guess we are really made for each other too. 🫶🏻
+                </p>
+
+                <p>
+                    I'm genuinely happy that you're a part of my life.
+                    Thank you for being a part of my happiness, my sadness,
+                    my loneliness, and every single phase of my life.
+                    I wish I could love you and take care of you more,
+                    which I will from now on. ❤️
+                    I know maine bahut pareshan kiya hai tujhe, par I love you
+                    sooo soooo much that I can't express it in words! 🥹
+                </p>
+
+                <p>
+                    Kabhi kabhi lagta hai ki kaash tu itni door nahi hoti,
+                    so we could meet, talk, have fun, and go on dates like all
+                    other couples. Par tere saath chhoti chhoti cheezein hi
+                    khush kar deti hain mujhko. Teri baatein, the way you love
+                    me and care for me, and every little moment with you
+                    genuinely makes me happy. 🥺💕
+                </p>
+
+                <p>
+                    Agar tu mera saath degi, toh I don't think this
+                    long-distance relationship is an obstacle for us.
+                    We can get through this. ❤️
+                    Babyy, please don't misunderstand me, but I genuinely
+                    love you sooo soo much! It's like I'm addicted to youuu,
+                    like we're some magnets, me North and tu South,
+                    and we attract each other. 🧲💗
+                    No matter how many times we fight, we both know that
+                    we love each other so much, and that makes me feel
+                    that you're always there for me!
+                </p>
+
+                <p>
+                    No matter what phase you're going through in your life,
+                    whether you're happy, sad, angry, depressed, or anything
+                    else, I want to be a part of it. I want you to feel that
+                    you're never alone and that I'm always there for you. 🫂❤️
+                </p>
+
+                <p>
+                    Thank you, Vanuuuuu, for being the most important part
+                    of my life. I don't think anyone could ever replace your
+                    place in my heart. You have a very, very special place
+                    in my heart. 💖
+                </p>
+
+                <p class="final-message">
+                    As always, Love you, Love you, Love youuu sooo
+                    soooooo muchhhhhhhh! 😭❤️💋
+                </p>
+
+                <h2 class="ending">Forever Yours ❤️</h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BACKGROUND MUSIC -->
+
+    <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+<!-- OUR PHOTO MEMORIES -->
+
+<div class="memory-section">
+
+    <h1>Our Little Memories ❤️</h1>
+    <p>Every picture holds a little piece of my heart.</p>
+
+    <div class="photo-gallery">
+
+        <div class="photo-frame">
+            <img src="images/couple1.jpg.jpeg" alt="Our sweet memory">
+            <p>My favourite person 🥹❤️</p>
+        </div>
+
+        <div class="photo-frame">
+            <img src="images/couple2.jpeg.jpeg" alt="Our cute memory">
+            <p>My forever favourite duo 💗</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CLICKABLE LOVE LETTER -->
+
+<div class="memory-section">
+
+    <h1>A Letter For You 💌</h1>
+
+    <p>
+        I wrote something for you with all my heart.
+        Tap the envelope to open it. ❤️
+    </p>
+
+    <div class="envelope-container" onclick="openLoveLetter()">
+
+        <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">❤️</div>
+        </div>
+
+        <p class="envelope-text">
+            Tap to open your letter 💌
+        </p>
+
+    </div>
+
+</div>
+
+<!-- LOVE LETTER IMAGE POPUP -->
+
+<div id="love-letter-popup" class="letter-popup hidden">
+
+    <button class="close-letter" onclick="closeLoveLetter()">
+        ✕
+    </button>
+
+    <h2>A Letter To My Favourite Person ❤️</h2>
+
+    <div class="handwritten-pages">
+
+        <img src="images/letter1.jpeg.jpeg" alt="Love letter page one">
+
+        <img src="images/letter2.jpeg.jpeg" alt="Love letter page two">
+
+    </div>
+
+    <p class="letter-caption">
+        From your Bablu, with all my love ❤️
+    </p>
+
+</div>
+
+<!-- SECRET SURPRISE -->
+
+<div class="memory-section secret-section">
+
+    <h1>One More Little Surprise 🥹</h1>
+
+    <p>
+        There's something I've been wishing for...
+    </p>
+
+    <button class="secret-heart" onclick="revealSecret()">
+        ❤️
+    </button>
+
+    <p>Tap the heart to unlock my secret</p>
+
+    <div id="secret-content" class="hidden">
+
+        <h2>10 Things I Wish I Could Do With You Today 💗</h2>
+
+        <div class="wish-list">
+
+            <div class="wish-card">01. Hold your hands and never let go. 🫶🏻</div>
+
+            <div class="wish-card">02. Give you the biggest hug ever. 🫂</div>
+
+            <div class="wish-card">03. Look into your eyes and tell you how much I love you. ❤️</div>
+
+            <div class="wish-card">04. Take you on the cutest anniversary date. 🌹</div>
+
+            <div class="wish-card">05. Eat your favourite food together. 🍰</div>
+
+            <div class="wish-card">06. Make you laugh until your cheeks hurt. 😂</div>
+
+            <div class="wish-card">07. Take cute pictures and make more memories. 📸</div>
+
+            <div class="wish-card">08. Cuddle with you while watching our favourite movie. 🎬</div>
+
+            <div class="wish-card">09. Hold you close and tell you that everything will be okay. 🥹</div>
+
+            <div class="wish-card">10. Kiss your forehead and whisper Happy Anniversary, my love. 💋❤️</div>
+
+        </div>
+
+        <h2 class="secret-ending">
+            Until I can do all these things in person,<br>
+            I'll keep loving you from here. ❤️
+        </h2>
+
+    </div>
+
+</div>
+</escape>
